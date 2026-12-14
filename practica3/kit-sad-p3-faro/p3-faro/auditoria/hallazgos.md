@@ -10,9 +10,18 @@ La plataforma de teórica (balanceadores y nodos) **no** entra: se revisa aparte
 
 Detrás de los dos puntos, **solo el dato**: sin la orden, sin la ruta y sin explicaciones.
 
-- A2 · Fichero con datos de alumnos que se ve en la web: ✍️
+- A2 · Fichero con datos de alumnos que se ve en la web: ✍️  
+
+curl http://10.80.1.10/robots.txt
+curl http://10.80.1.10/<carpeta_de_Disallow>/
+
 - A2 · Contraseña del usuario profesor en la web: ✍️
+
+volante1
+
 - A2 · Versión del servicio que contesta sin contraseña en datos: ✍️
+
+redis-cli -h 10.80.1.20 -p 6390 INFO server
 
 ## Hallazgos
 
