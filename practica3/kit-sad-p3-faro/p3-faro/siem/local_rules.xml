@@ -15,8 +15,22 @@
 
   <!-- ✍️ A4 · La 100010, nivel 12: alguien usa una webshell (un .php de /subidas/ con «?cmd=») -->
 
+  <rule id="100010" level="12">
+    <if_sid>31100</if_sid>
+    <url type="pcre2">^/subidas/.*\.php\?cmd=</url>
+    <description>Faro: posible ejecución de webshell en directorio de subidas</description>
+  </rule>
+
 
   <!-- ✍️ A4 · La 100011, nivel 10: alguien ENTRA por SSH desde Internet (la red 198.18.80.0/24) -->
 
+  <!-- A4 · Acceso SSH desde la red externa -->
+  <rule id="100011" level="10">
+    <if_sid>5715</if_sid>
+     <srcip>198.18.80.0/24</srcip>
+    <description>Faro: inicio de sesión SSH desde Internet</description>
+  </rule>
 
+<!-- Esta regla utiliza la 5715 como regla padre, correspondiente a una autenticación SSH correcta. -->
+<!-- La dirección 198.18.80. identifica el comienzo de las IP de la red 198.18.80.0/24. -->
 </group>
