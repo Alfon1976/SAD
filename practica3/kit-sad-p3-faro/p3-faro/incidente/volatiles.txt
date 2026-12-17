@@ -1,0 +1,19 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          92  0.0  0.0   4328  3768 pts/1    Ss   12:28   0:00 bash
+root         991  100  0.0   6408  3884 pts/1    R+   12:36   0:00  \_ ps auxf
+root           1  0.1  0.0   1108   768 pts/0    Ss   12:28   0:00 /sbin/docker-init -- faro
+root           8  0.0  0.0   2588  1508 pts/0    S+   12:28   0:00 sleep infinity
+root          25  0.0  0.0   4064  2044 pts/0    S+   12:28   0:00  \_ /bin/bash /usr/local/bin/faro
+root          28  0.2  0.0   4064  1816 pts/0    S+   12:28   0:01      \_ /bin/bash /usr/local/bin/faro
+root         990  0.0  0.0   2588  1532 pts/0    S+   12:35   0:00          \_ sleep 2
+root          34  0.0  0.0 150024  2940 ?        Ssl  12:28   0:00 rsyslogd
+root          39  0.0  0.0  11792  2784 ?        Ss   12:28   0:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root          42  0.0  0.0  14716  2552 ?        Ss   12:28   0:00 nginx: master process nginx
+www-data      43  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      44  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      45  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      46  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      47  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      48  0.0  0.0  15084  3592 ?        S    12:28   0:00  \_ nginx: worker process
+www-data      49  0.0  0.0  15084  3528 ?        S    12:28   0:00  \_ nginx: worker process
+root          51  0.0  0.0   3864  1780 ?        Ss   12:28   0:00 cron
