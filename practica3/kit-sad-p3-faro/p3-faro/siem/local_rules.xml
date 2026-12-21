@@ -15,9 +15,10 @@
 
   <!-- ✍️ A4 · La 100010, nivel 12: alguien usa una webshell (un .php de /subidas/ con «?cmd=») -->
 
-  <rule id="100010" level="12">
+<rule id="100010" level="12">
     <if_sid>31100</if_sid>
-    <url type="pcre2">^/subidas/.*\.php\?cmd=</url>
+    <url>/subidas/</url>
+    <match>.php?cmd=</match>
     <description>Faro: posible ejecución de webshell en directorio de subidas</description>
   </rule>
 

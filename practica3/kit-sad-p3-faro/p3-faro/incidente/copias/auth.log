@@ -1,0 +1,75 @@
+2026-12-21T16:25:48.457620+00:00 web sshd[63]: Server listening on :: port 22.
+2026-12-21T16:26:08.185497+00:00 web unix_chkpwd[115]: password check failed for user (root)
+2026-12-21T16:26:08.185943+00:00 web sshd-session[113]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=root
+2026-12-21T16:26:10.522401+00:00 web sshd-session[113]: Failed password for root from 198.18.80.66 port 48736 ssh2
+2026-12-21T16:26:10.526112+00:00 web sshd-session[113]: Connection closed by authenticating user root 198.18.80.66 port 48736 [preauth]
+2026-12-21T16:26:10.636502+00:00 web unix_chkpwd[126]: password check failed for user (root)
+2026-12-21T16:26:10.636945+00:00 web sshd-session[124]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=root
+2026-12-21T16:26:12.954849+00:00 web sshd-session[124]: Failed password for root from 198.18.80.66 port 48750 ssh2
+2026-12-21T16:26:12.977681+00:00 web sshd-session[124]: Connection closed by authenticating user root 198.18.80.66 port 48750 [preauth]
+2026-12-21T16:26:16.142583+00:00 web sshd-session[135]: Received disconnect from 198.18.80.66 port 40446:11: Bye Bye [preauth]
+2026-12-21T16:26:16.142605+00:00 web sshd-session[135]: Disconnected from authenticating user profesor 198.18.80.66 port 40446 [preauth]
+2026-12-21T16:26:16.467435+00:00 web unix_chkpwd[146]: password check failed for user (profesor)
+2026-12-21T16:26:16.467437+00:00 web unix_chkpwd[145]: password check failed for user (profesor)
+2026-12-21T16:26:16.467905+00:00 web sshd-session[138]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:16.467909+00:00 web sshd-session[137]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:16.469006+00:00 web unix_chkpwd[148]: password check failed for user (profesor)
+2026-12-21T16:26:16.469357+00:00 web unix_chkpwd[147]: password check failed for user (profesor)
+2026-12-21T16:26:16.469375+00:00 web sshd-session[140]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:16.469671+00:00 web sshd-session[139]: pam_unix(sshd:auth): authentication failure; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:18.198441+00:00 web sshd-session[139]: Failed password for profesor from 198.18.80.66 port 40456 ssh2
+2026-12-21T16:26:18.264452+00:00 web sshd-session[138]: Failed password for profesor from 198.18.80.66 port 40452 ssh2
+2026-12-21T16:26:18.413676+00:00 web sshd-session[137]: Failed password for profesor from 198.18.80.66 port 40450 ssh2
+2026-12-21T16:26:18.957713+00:00 web sshd-session[140]: Failed password for profesor from 198.18.80.66 port 40454 ssh2
+2026-12-21T16:26:19.572761+00:00 web unix_chkpwd[158]: password check failed for user (profesor)
+2026-12-21T16:26:19.572763+00:00 web unix_chkpwd[157]: password check failed for user (profesor)
+2026-12-21T16:26:19.572764+00:00 web unix_chkpwd[159]: password check failed for user (profesor)
+2026-12-21T16:26:19.572771+00:00 web unix_chkpwd[160]: password check failed for user (profesor)
+2026-12-21T16:26:21.437835+00:00 web sshd-session[139]: Failed password for profesor from 198.18.80.66 port 40456 ssh2
+2026-12-21T16:26:21.610258+00:00 web sshd-session[138]: Failed password for profesor from 198.18.80.66 port 40452 ssh2
+2026-12-21T16:26:21.857775+00:00 web sshd-session[140]: Failed password for profesor from 198.18.80.66 port 40454 ssh2
+2026-12-21T16:26:21.981730+00:00 web sshd-session[137]: Failed password for profesor from 198.18.80.66 port 40450 ssh2
+2026-12-21T16:26:22.668194+00:00 web unix_chkpwd[169]: password check failed for user (profesor)
+2026-12-21T16:26:22.668425+00:00 web unix_chkpwd[170]: password check failed for user (profesor)
+2026-12-21T16:26:22.668708+00:00 web unix_chkpwd[171]: password check failed for user (profesor)
+2026-12-21T16:26:22.668781+00:00 web unix_chkpwd[172]: password check failed for user (profesor)
+2026-12-21T16:26:23.935583+00:00 web sshd-session[139]: Failed password for profesor from 198.18.80.66 port 40456 ssh2
+2026-12-21T16:26:24.211903+00:00 web unix_chkpwd[173]: password check failed for user (profesor)
+2026-12-21T16:26:24.945271+00:00 web sshd-session[137]: Failed password for profesor from 198.18.80.66 port 40450 ssh2
+2026-12-21T16:26:25.031489+00:00 web sshd-session[140]: Failed password for profesor from 198.18.80.66 port 40454 ssh2
+2026-12-21T16:26:25.301618+00:00 web sshd-session[138]: Failed password for profesor from 198.18.80.66 port 40452 ssh2
+2026-12-21T16:26:25.762025+00:00 web unix_chkpwd[178]: password check failed for user (profesor)
+2026-12-21T16:26:25.762504+00:00 web unix_chkpwd[179]: password check failed for user (profesor)
+2026-12-21T16:26:25.771721+00:00 web sshd-session[140]: Accepted password for profesor from 198.18.80.66 port 40454 ssh2
+2026-12-21T16:26:25.773901+00:00 web sshd-session[140]: pam_unix(sshd:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:26:25.780309+00:00 web sshd-session[140]: pam_env(sshd:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:26:25.781652+00:00 web sshd-session[186]: Connection closed by 198.18.80.66 port 40454
+2026-12-21T16:26:25.781961+00:00 web sshd-session[140]: pam_unix(sshd:session): session closed for user profesor
+2026-12-21T16:26:25.952612+00:00 web sshd-session[139]: Failed password for profesor from 198.18.80.66 port 40456 ssh2
+2026-12-21T16:26:27.269883+00:00 web sshd-session[139]: Connection closed by authenticating user profesor 198.18.80.66 port 40456 [preauth]
+2026-12-21T16:26:27.270960+00:00 web sshd-session[139]: PAM 3 more authentication failures; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:27.270966+00:00 web sshd-session[139]: PAM service(sshd) ignoring max retries; 4 > 3
+2026-12-21T16:26:27.533228+00:00 web sshd-session[138]: Failed password for profesor from 198.18.80.66 port 40452 ssh2
+2026-12-21T16:26:27.804311+00:00 web sshd-session[137]: Failed password for profesor from 198.18.80.66 port 40450 ssh2
+2026-12-21T16:26:28.818155+00:00 web sshd-session[138]: Connection closed by authenticating user profesor 198.18.80.66 port 40452 [preauth]
+2026-12-21T16:26:28.818157+00:00 web sshd-session[137]: Connection closed by authenticating user profesor 198.18.80.66 port 40450 [preauth]
+2026-12-21T16:26:28.819083+00:00 web sshd-session[137]: PAM 3 more authentication failures; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:28.819085+00:00 web sshd-session[138]: PAM 3 more authentication failures; logname=root uid=0 euid=0 tty=ssh ruser= rhost=198.18.80.66  user=profesor
+2026-12-21T16:26:28.819090+00:00 web sshd-session[137]: PAM service(sshd) ignoring max retries; 4 > 3
+2026-12-21T16:26:28.819091+00:00 web sshd-session[138]: PAM service(sshd) ignoring max retries; 4 > 3
+2026-12-21T16:26:29.916105+00:00 web sshd-session[195]: Accepted password for profesor from 198.18.80.66 port 52872 ssh2
+2026-12-21T16:26:29.917639+00:00 web sshd-session[195]: pam_unix(sshd:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:26:29.922232+00:00 web sshd-session[195]: pam_env(sshd:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:26:29.935771+00:00 web sshd-session[203]: Received disconnect from 198.18.80.66 port 52872:11: disconnected by user
+2026-12-21T16:26:29.935920+00:00 web sshd-session[203]: Disconnected from user profesor 198.18.80.66 port 52872
+2026-12-21T16:26:29.936617+00:00 web sshd-session[195]: pam_unix(sshd:session): session closed for user profesor
+2026-12-21T16:30:01.475073+00:00 web CRON[645]: pam_env(cron:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:30:01.475240+00:00 web CRON[645]: pam_unix(cron:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:35:01.476076+00:00 web CRON[1245]: pam_env(cron:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:35:01.476216+00:00 web CRON[1245]: pam_unix(cron:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:40:01.478916+00:00 web CRON[1849]: pam_env(cron:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:40:01.479084+00:00 web CRON[1849]: pam_unix(cron:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:42:17.212174+00:00 web CRON[1849]: pam_unix(cron:session): session closed for user profesor
+2026-12-21T16:45:01.217893+00:00 web CRON[2455]: pam_env(cron:session): Unable to open env file: /etc/default/locale
+2026-12-21T16:45:01.218072+00:00 web CRON[2455]: pam_unix(cron:session): session opened for user profesor(uid=1000) by root(uid=0)
+2026-12-21T16:47:16.220212+00:00 web CRON[2455]: pam_unix(cron:session): session closed for user profesor

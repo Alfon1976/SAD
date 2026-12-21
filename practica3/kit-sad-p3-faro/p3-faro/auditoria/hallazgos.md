@@ -10,37 +10,24 @@ La plataforma de teórica (balanceadores y nodos) **no** entra: se revisa aparte
 
 Detrás de los dos puntos, **solo el dato**: sin la orden, sin la ruta y sin explicaciones.
 
-- A2 · Fichero con datos de alumnos que se ve en la web: ✍️  
+- A2 · Fichero con datos de alumnos que se ve en la web: ✍️  alumnos-2026.csv
 
-curl http://10.80.1.10/robots.txt
-curl http://10.80.1.10/<carpeta_de_Disallow>/
+- A2 · Contraseña del usuario profesor en la web: ✍️ volante1
 
-- A2 · Contraseña del usuario profesor en la web: ✍️
-
-volante1
-
-- A2 · Versión del servicio que contesta sin contraseña en datos: ✍️
-
-redis-cli -h 10.80.1.20 -p 6390 INFO server
+- A2 · Versión del servicio que contesta sin contraseña en datos: ✍️ 8.0.2
 
 ## Hallazgos
 
 De más grave a menos (se ordenan moviendo filas enteras). La nota, con punto; la gravedad, con la palabra de su tramo.
 
+
 | ID | Máquina | Qué pasa | CVSS | Gravedad |
 |---|---|---|:-:|---|
+| H4 | 10.80.1.20 | Redis escucha en el puerto 6390 sin contraseña: cualquiera en la red puede leer, modificar o borrar datos libremente | 9.8 | Crítica |
+| H3 | 10.80.1.10 | La cuenta SSH profesor usa una contraseña de diccionario (volante1), exponiendo el acceso remoto al servidor web y sus documentos | 8.8 | Alta |
+| H2 | 10.80.1.10 | Una ruta en robots.txt permite descargar sin autorización alumnos-2026.csv con datos personales de alumnos | 7.5 | Alta |
 | H1 | 10.80.1.10 | 👀 Nginx dice su versión en la cabecera Server (nginx/1.26.3): el atacante sabe qué fallos buscar | 5.3 | Media |
-| H2 | | ✍️ | | |
 
-H2 (10.80.1.10 — fichero .csv expuesto): Una ruta en robots.txt permite descargar sin autorización un archivo .csv con datos personales de alumnos.
-
-| H3 | | ✍️ | | |
-
-H3 (10.80.1.10 — contraseña débil): La cuenta SSH profesor usa una contraseña de diccionario (volante1), exponiendo el acceso remoto al servidor web y sus documentos.
-
-| H4 | | ✍️ | | |
-
-H4 (10.80.1.20 — Redis sin autenticación): El servicio Redis en el puerto 6390 no pide contraseña, permitiendo leer, modificar o borrar datos libremente.
 
 ## Recomendaciones
 
