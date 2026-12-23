@@ -32,6 +32,17 @@
     <description>Faro: inicio de sesión SSH desde Internet</description>
   </rule>
 
+
+
+    <!-- A★ · La 100012, nivel 8: descarga de /copias/ desde Internet (198.18.80.0/24) -->
+  <rule id="100012" level="8">
+    <if_sid>31100, 31108</if_sid>
+    <srcip>198.18.80.0/24</srcip>
+    <url>/copias/</url>
+    <description>Faro: descarga de copia de seguridad desde Internet</description>
+  </rule>
+
+
 <!-- Esta regla utiliza la 5715 como regla padre, correspondiente a una autenticación SSH correcta. -->
 <!-- La dirección 198.18.80. identifica el comienzo de las IP de la red 198.18.80.0/24. -->
 </group>
